@@ -1,0 +1,176 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,698;1,698&family=Poppins:wght@200;600&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+
+    --cor-primaria: #86B2EB;
+    --cor-fundo-tela: aliceblue;
+
+    --fonte-principal: "Poppins", sans-serif;
+
+    --cor-fonte: #191B1C;
+}
+
+body {
+  background-color: var(--cor-primaria);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.container {
+
+  
+    border-radius: 1rem;
+    box-shadow: 10px 20px 100px rgb(0, 0, 0, 2.7);
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+    background-color: var(--cor-fundo-tela);
+    padding: 3rem;
+}
+
+
+#start-container h1 {
+
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+#start-container p {
+
+    text-align: center;
+    font-family: var(--fonte-principal);
+    font-weight: 600;
+    color: var(--cor-fonte);
+}
+#start-screen {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+#start-btn { 
+
+    align-items: center;
+    width: 130px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: var(--cor-primaria);
+    justify-content: center;
+    cursor: pointer;
+    
+  
+}
+
+ .screen {
+
+   border-radius: 1rem;
+    box-shadow: 10px 20px 100px rgba(0, 0, 0, 0.4); /* O valor 2.7 no alpha era inválido, use 0.4 */
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--cor-fundo-tela);
+    padding: 3rem;
+    text-align: center;
+    
+    /* ADICIONE ISSO PARA CENTRALIZAR O CONTEÚDO */
+    display: none; /* Continua escondido por padrão */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+ }
+#quiz-screen {
+    display: active !important;/*important é utlizado para forçar a aplicação dessa regra, mesmo que haja outras regras conflitantes. No caso, ele garante que a tela do quiz seja exibida quando a classe "active" for adicionada, independentemente de outras regras de estilo que possam estar presentes. */
+}
+ .screen.active {
+    display: flex;
+ }
+ .quiz-info {
+
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    margin-bottom:10px ;
+ }
+
+ #result-screen {
+    display: active;
+    border-radius: 1rem;
+    box-shadow: 10px 20px 100px rgb(0, 0, 0, 2.7);
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+    background-color: var(--cor-fundo-tela);
+    
+
+
+
+ }
+
+ #result h1 {
+
+    font-style: var(--fonte-principal);
+    font-weight: 800;
+ }
+
+ #result-screen p {
+
+    
+    font-family: var(--fonte-principal);
+    font-weight: 600;
+ }
+
+ #restart-btn { 
+
+    background-color: var(--cor-primaria);
+    padding: 10px;
+    font-size: 1.6rem;
+    font-style: var(--fonte-principal);
+    border-radius: 5px;
+    border-color: #86B2EB;
+    cursor: pointer;
+
+ }
+
+ .answers-btn {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    background-color: var(--cor-primaria);
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    font-family: var(--fonte-principal);
+    font-weight: 600;
+    border-color: #86B2EB;
+    border-radius: 5px;
+    border-bottom: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease
+ }
+ .answers-btn:hover {
+
+    background-color: #3d84c6;
+    transform: translateY(-2px);
+ }
+
+ /* A classe .answers-btn estiliza os botões de resposta na interface do quiz. Ela utiliza display: flex com flex-direction: column para organizar os botões verticalmente, e gap: 10px adiciona espaçamento entre eles. O margin-top: 20px fornece espaçamento superior em relação a outros elementos. O fundo é definido com uma variável de cor primária (var(--cor-primaria)), com largura total (width: 100%), preenchimento de 10px para espaço interno e cursor de ponteiro para indicar interatividade.
+
+O estilo da fonte inclui a família de fonte primária (var(--fonte-principal)) e peso de 600 para texto em negrito. As bordas são definidas com uma cor correspondente à primária, raio de 5px para cantos arredondados e uma sombra sutil inferior usando border-bottom com valor rgba para transparência. Transições em background-color e transform criam animações suaves de 0,3s e 0,2s, respectivamente.
+
+A pseudoclasse .answers-btn:hover altera o fundo para um tom mais escuro (#3d84c6) ao passar o mouse e aplica uma transformação leve (translateY(-2px)) para um efeito de elevação, melhorando o feedback do usuário sem alterar outras propriedades. */
